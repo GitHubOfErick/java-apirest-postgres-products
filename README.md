@@ -1,4 +1,4 @@
-# Creation of an API Rest-Java spring Boot application connected to a PostgreSQL database
+# Creation of an API Rest-Java spring Boot application connected to a PostgreSQL database which does the CRUD
 
 This is an API Rest application that runs in Java-Spring Boot and connected to a PostgreSQL database. This application was made to store general products such as shampoo, toothpaste, jeans and so on like in malls. 
 
